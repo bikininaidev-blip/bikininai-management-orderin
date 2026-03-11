@@ -1,0 +1,36 @@
+{
+  "name": "or-m-1.0.1",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "npm run dev:frontend",
+    "dev:frontend": "vite",
+    "dev:backend": "npm --prefix ./backend run dev",
+    "dev:all": "node ./scripts/dev-all.mjs",
+    "build": "npm run build:frontend",
+    "build:frontend": "vite build",
+    "start:backend": "npm --prefix ./backend run start",
+    "preview": "vite preview",
+    "seed:demo": "node ./scripts/seed-demo-account.mjs",
+    "deploy:cloudrun:secure": "powershell -ExecutionPolicy Bypass -File ./scripts/deploy-cloudrun-secure.ps1"
+  },
+  "dependencies": {
+    "@google/genai": "^1.39.0",
+    "@supabase/supabase-js": "^2.90.1",
+    "argon2-browser": "^1.18.0",
+    "maplibre-gl": "^5.17.0",
+    "qrcode.react": "^4.2.0",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.3",
+    "react-router-dom": "^6.30.3",
+    "supabase": "^2.75.5",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "typescript": "~5.8.2",
+    "vite": "^6.2.0"
+  }
+}

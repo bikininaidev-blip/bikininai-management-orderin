@@ -1,0 +1,12 @@
+# Prevent local secrets and heavy folders from being uploaded to Cloud Build source.
+node_modules
+dist
+dist-ssr
+.git
+.gitignore
+.dockerignore
+.env
+.env.local
+.env.*
+!.env.deploy.example
+*.log

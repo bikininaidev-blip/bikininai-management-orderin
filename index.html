@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <!-- ✅ Favicon -->
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Orderin POS</title>
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class', // Disable automatic media-query based dark mode
+        theme: {
+          extend: {
+            colors: {
+              // Override indigo to use the new Orange Brand Palette (#FD7428)
+              indigo: {
+                50: '#fff8f4',
+                100: '#ffefe5',
+                200: '#ffdcc2',
+                300: '#ffc296',
+                400: '#ffa163',
+                500: '#FD7428', // Primary Brand Color
+                600: '#e85d18', // Darker for hover
+                700: '#c2450c', // Header background
+                800: '#99350f',
+                900: '#7d2e12',
+                950: '#451608',
+              }
+            }
+          }
+        }
+      }
+    </script>
+
+    <!-- Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Base Styles -->
+    <style>
+      /* Increased base font size to 105% (approx 16.8px) */
+      html {
+        font-size: 105%;
+      }
+      body {
+        font-family: 'Inter', sans-serif;
+        background-color: #f3f4f6;
+      }
+    </style>
+
+    <!-- Import Maps -->
+    <script type="importmap">
+      {
+        "imports": {
+          "react": "https://esm.sh/react@^19.2.3",
+          "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+          "react/": "https://esm.sh/react@^19.2.3/",
+          "react-router-dom": "https://esm.sh/react-router-dom@6.22.3",
+          "@supabase/supabase-js": "https://esm.sh/@supabase/supabase-js@^2.90.1",
+          "@google/genai": "https://esm.sh/@google/genai@^1.38.0",
+          "zod": "https://esm.sh/zod@^3.23.8"
+        }
+      }
+    </script>
+
+    <!-- App CSS -->
+    <link rel="stylesheet" href="/index.css" />
+  </head>
+
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>

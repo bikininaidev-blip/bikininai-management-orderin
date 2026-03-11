@@ -1,0 +1,31 @@
+steps:
+  - name: "gcr.io/cloud-builders/docker"
+    args:
+      - "build"
+      - "-t"
+      - "$_IMAGE"
+      - "--build-arg"
+      - "VITE_MAPTILER_KEY=$_VITE_MAPTILER_KEY"
+      - "--build-arg"
+      - "VITE_SUPABASE_URL=$_VITE_SUPABASE_URL"
+      - "--build-arg"
+      - "VITE_SUPABASE_ANON_KEY=$_VITE_SUPABASE_ANON_KEY"
+      - "--build-arg"
+      - "VITE_API_MODE=$_VITE_API_MODE"
+      - "--build-arg"
+      - "VITE_GEMINI_TEXT_MODEL=$_VITE_GEMINI_TEXT_MODEL"
+      - "--build-arg"
+      - "VITE_GEMINI_IMAGE_MODEL=$_VITE_GEMINI_IMAGE_MODEL"
+      - "."
+images:
+  - "$_IMAGE"
+substitutions:
+  _IMAGE: ""
+  _VITE_MAPTILER_KEY: ""
+  _VITE_SUPABASE_URL: ""
+  _VITE_SUPABASE_ANON_KEY: ""
+  _VITE_API_MODE: ""
+  _VITE_GEMINI_TEXT_MODEL: "gemini-2.5-flash"
+  _VITE_GEMINI_IMAGE_MODEL: "imagen-4.0-generate-001"
+options:
+  logging: CLOUD_LOGGING_ONLY
